@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.9.19] - 2026-12-09
+
+### Changed
+- Tested up to WordPress 7.2.
+- Development dependencies updated for open security advisories (build tooling only; the plugin code is unchanged).
+
 ## [1.9.18] - 2026-11-26
 
 ### Added

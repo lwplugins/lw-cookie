@@ -2,8 +2,8 @@
 Contributors: lwplugins
 Tags: cookie, gdpr, consent, privacy, compliance
 Requires at least: 6.6
-Tested up to: 7.1
-Stable tag: 1.9.18
+Tested up to: 7.2
+Stable tag: 1.9.19
 Requires PHP: 8.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -190,6 +190,10 @@ Yes! LW Cookie has full WP-CLI support:
 5. Settings page - Categories tab
 
 == Changelog ==
+
+= 1.9.19 =
+* Update: Tested up to WordPress 7.2.
+* Update: Development dependencies updated for open security advisories (build tooling only; the plugin code is unchanged).
 
 = 1.9.18 =
 * New: `lw_cookie_exempt_hosts` filter: another plugin can let a host's scripts load before consent (cookie writes stay blocked). LW Pixel uses it to load the Google tag before consent under Google Consent Mode v2.
